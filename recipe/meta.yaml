@@ -3,7 +3,7 @@
 
 package:
   name: r-semnetdictionaries
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: beb7ce8ac41616be267a1ced69577da818913564d781f933a2d473f0e54a6d2c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
